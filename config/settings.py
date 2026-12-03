@@ -39,8 +39,12 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'rest_framework',   # <-- Django REST Framework
     'biblioteca',
+<<<<<<< HEAD
     'colegio',
     'matriculas',
+=======
+    'estudiantes',
+>>>>>>> 9a2c98f5ac3bae929c0f0c049199a3e65ace60e5
     
 
     
